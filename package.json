@@ -1,0 +1,16 @@
+{
+  "name": "snake-game-homework",
+  "version": "1.0.0",
+  "description": "可愛單頁貪吃蛇作業：雙食物、暫停、超級食物與穿牆模式。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "snake",
+    "game",
+    "homework"
+  ],
+  "author": "",
+  "license": "MIT"
+}

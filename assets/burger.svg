@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="微笑漢堡">
+  <rect width="96" height="96" fill="none"/>
+  <path d="M18 43c2-18 18-28 31-28s29 10 31 28H18Z" fill="#ffc83d"/>
+  <path d="M20 43h58c5 0 9 4 9 9s-4 9-9 9H20c-5 0-9-4-9-9s4-9 9-9Z" fill="#8bd64d"/>
+  <path d="M17 54h62c4 0 7 3 7 7s-3 7-7 7H17c-4 0-7-3-7-7s3-7 7-7Z" fill="#f04a36"/>
+  <path d="M19 66h58c4 0 8 4 8 8s-4 8-8 8H19c-4 0-8-4-8-8s4-8 8-8Z" fill="#f7b52c"/>
+  <g fill="#fff7d6">
+    <ellipse cx="34" cy="29" rx="4" ry="2" transform="rotate(18 34 29)"/>
+    <ellipse cx="49" cy="24" rx="4" ry="2" transform="rotate(-10 49 24)"/>
+    <ellipse cx="63" cy="31" rx="4" ry="2" transform="rotate(18 63 31)"/>
+  </g>
+  <g fill="#1d2a22">
+    <circle cx="39" cy="51" r="3"/>
+    <circle cx="57" cy="51" r="3"/>
+  </g>
+  <path d="M41 59c5 4 10 4 15 0" fill="none" stroke="#1d2a22" stroke-width="3" stroke-linecap="round"/>
+</svg>
